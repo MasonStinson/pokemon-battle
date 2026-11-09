@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Battle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Pokemon Battle</h1>
+        <p>Choose two Pokemon to see who wins!</p>
+
+        <form id="battle-form">
+            <label for="first-pokemon">First Pokemon:</label>
+            <input type="text" id="first-pokemon">
+
+            <label for="second-pokemon">Second Pokemon:</label>
+            <input type="text" id="second-pokemon">
+
+            <button type="submit">Battle</button>
+        </form>
+
+        <p id="message"></p>
+
+        <h2 id="battle-count">0 battles</h2>
+        <button type="button" id="clear-all">Clear All</button>
+
+        <section id="battle-log"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
